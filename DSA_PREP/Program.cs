@@ -14,6 +14,8 @@ using DSA_PREP.VIghnesh.Arrays.TwoDimension_Array;
 using DSA_PREP.VIghnesh.Recursion;
 using DSA_PREP.VIghnesh.Revision.Array;
 using DSA_PREP.VIghnesh.Revision.Array.AlgosConfusionQuestion;
+using DSA_PREP.VIghnesh.Strings;
+using DSA_PREP.VIghnesh.Strings.TwoPointer;
 using DSA_PREP.VIghnesh.SystemDesign.LiskovSubstituion_Principle.LiskovFailing;
 using DSA_PREP.VIghnesh.SystemDesign.ObserverDesignPattern.ImplClasses.ObservableImpl;
 using DSA_PREP.VIghnesh.SystemDesign.ObserverDesignPattern.ImplClasses.ObserverImpl;
@@ -210,9 +212,28 @@ public class Program
         //Console.WriteLine(median);
 
         // int[] arr = [2, 3, 4, 7, 11]; int k = 5;
-        int[] arr = [4, 7, 8]; int k = 3;
-      int missing =  Kth_Missing_Positive_Number.OptimalSolutionBinarySearch(arr, 3);
+        //  int[] arr = [4, 7, 8]; int k = 3;
+        //int missing =  Kth_Missing_Positive_Number.OptimalSolutionBinarySearch(arr, 3);
 
-        Console.WriteLine(missing);
+        //  Console.WriteLine(missing);
+
+
+        // Strings 
+
+        //BasicsStrings.StringBasics();
+
+        //char[] str = ['h', 'e', 'l', 'l', 'o'];
+
+        //ReverseString.ReverseStr(str);
+
+
+        // string s = "A man, a plan, a canal: Panama";
+
+        //bool isPali =  PalindromeOrNot.StirngPalindromeOrNot(s);
+        // Console.WriteLine(isPali);
+
+        string str = "afgfea";
+        bool res = ValidPalindromeII.ValidPalindromesII(str);
+        Console.WriteLine(res);
     }
 }

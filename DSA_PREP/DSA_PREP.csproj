@@ -10,7 +10,6 @@
   <ItemGroup>
     <Folder Include="VIghnesh\Arrays\Largest_Subarray_with_Sum_Zero\" />
     <Folder Include="VIghnesh\Doubts\" />
-    <Folder Include="VIghnesh\Strings\" />
     <Folder Include="VIghnesh\SystemDesign\StratergyDesignPattern\StartergyDesignPatternSolution\" />
     <Folder Include="VIghnesh\SystemDesign\StratergyDesignPattern\StrategryFailing\" />
   </ItemGroup>
