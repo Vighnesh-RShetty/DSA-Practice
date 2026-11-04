@@ -119,8 +119,8 @@ using Revison_First_.Binary_Search.BS_ON_ANSWERS;
 //int minCap = Capacity_Of_Ships_Packages_Within_D_Days.Capacity_Of_Ship([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 5);
 //Console.WriteLine(minCap);
 
-int[] arr = [12,34,62,90];
-int m = 2;
-int pages = Allocate_Books.AllocateBooks(arr, m);
+//int[] arr = [12,34,62,90];
+//int m = 2;
+//int pages = Allocate_Books.AllocateBooks(arr, m);
 
-Console.WriteLine(pages);
+//Console.WriteLine(pages);
