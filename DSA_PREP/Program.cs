@@ -232,8 +232,12 @@ public class Program
         //bool isPali =  PalindromeOrNot.StirngPalindromeOrNot(s);
         // Console.WriteLine(isPali);
 
-        string str = "afgfea";
-        bool res = ValidPalindromeII.ValidPalindromesII(str);
-        Console.WriteLine(res);
+        //string str = "afgfea";
+        //bool res = ValidPalindromeII.ValidPalindromesII(str);
+        //Console.WriteLine(res);
+
+        string str = "babad";
+         str =Longest_Palindromic_String.PalindormeStrig(str);
+        Console.WriteLine(str);
     }
 }
