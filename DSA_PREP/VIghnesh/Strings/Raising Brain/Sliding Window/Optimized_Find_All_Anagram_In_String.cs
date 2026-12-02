@@ -51,13 +51,16 @@ public class Optimized_Find_All_Anagram_In_String
 
             if (right - left + 1 > p.Length)
 
-            { 
-                if (pMap.ContainsKey(p[left]) && (sMap[s[left]] <= pMap[s[left]]))
+            {
+                sMap[s[left]]--;
+                if (pMap.ContainsKey(s[left]) && (sMap[s[left]] < pMap[s[left]]))
                     {
 
                     count++;
                 }
-                sMap[s[left]]--;
+
+                left++; 
+                
             }
 
             if (count == 0)
