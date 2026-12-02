@@ -244,8 +244,11 @@ public class Program
         string s = "cbaebabacd";
         string p = "abc";
         //List<int> startingIndex = Find_all_Anagram_in_a_string.Substrings(s, p);
-        List<int> startingIndex = Find_all_Anagram_in_a_string.Anagram_Brute_Force(s, p);
+        //List<int> startingIndex = Find_all_Anagram_in_a_string.Anagram_Brute_Force(s, p);
 
-        Console.WriteLine(startingIndex);
+        //Console.WriteLine(startingIndex);
+
+         List<int> res = Optimized_Find_All_Anagram_In_String.FindAllSubString_Optim(s, p);
+        Console.WriteLine(res);
     }
 }

@@ -11,6 +11,7 @@ public class Optimized_Find_All_Anagram_In_String
 
     public static List<int> FindAllSubString_Optim(string s, string p)
     {
+      
         //eg : cbaebabacd , abc
         int count = p.Length;
         int left = 0;
@@ -32,7 +33,7 @@ public class Optimized_Find_All_Anagram_In_String
             }
         }
 
-        for (int right = 0; right <= s.Length; right++)
+        for (int right = 0; right < s.Length; right++)
         {
             if (sMap.ContainsKey(s[right]))
             {
@@ -49,15 +50,26 @@ public class Optimized_Find_All_Anagram_In_String
             }
 
             if (right - left + 1 > p.Length)
-            {
-                if(pMap.ContainsKey(p[left]) && sMap) {
+
+            { 
+                if (pMap.ContainsKey(p[left]) && (sMap[s[left]] <= pMap[s[left]]))
+                    {
+
+                    count++;
+                }
+                sMap[s[left]]--;
             }
 
-            if(count==0 && (left - right + 1) == p.Length)
+            if (count == 0)
             {
                 res.Add(left);
             }
 
         }
+
+        return res;
+       
+
     }
+
 }
