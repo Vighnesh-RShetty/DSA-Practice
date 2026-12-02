@@ -1,4 +1,5 @@
 ﻿using System.Globalization;
+using System.Security;
 
 namespace DSA_PREP.VIghnesh.Strings.TwoPointer;
 
@@ -37,5 +38,39 @@ public class Longest_Palindromic_String
 
         }
         return true;
+    }
+
+    public static string OptimisedStringQUestion(string str)
+    {
+        int start = 0;
+        int maxLength = 1;
+        for(int i = 0; i < str.Length; i++)
+        {
+            int odd = CheckAndReturnLength(str, i, i);
+            int even = CheckAndReturnLength(str, i, i + 1);
+
+
+            int currentLength = Math.Max(odd, even);
+
+            if(currentLength > maxLength)
+            {
+                maxLength = currentLength;
+                start = i - (currentLength - 1) / 2;
+
+            }
+        }
+        return str.Substring(start, maxLength);
+    }
+
+    public static int CheckAndReturnLength(string str,int l,int r)
+    {
+        while (l >= 0 && r < str.Length&&l<r)
+        {
+            if (str[l] == str[r])
+            {
+                l--;r++;
+            }
+        }
+        return r - l -1;
     }
 }

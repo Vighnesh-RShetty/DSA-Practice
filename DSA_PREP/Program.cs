@@ -15,6 +15,7 @@ using DSA_PREP.VIghnesh.Recursion;
 using DSA_PREP.VIghnesh.Revision.Array;
 using DSA_PREP.VIghnesh.Revision.Array.AlgosConfusionQuestion;
 using DSA_PREP.VIghnesh.Strings;
+using DSA_PREP.VIghnesh.Strings.Raising_Brain.Sliding_Window;
 using DSA_PREP.VIghnesh.Strings.TwoPointer;
 using DSA_PREP.VIghnesh.SystemDesign.LiskovSubstituion_Principle.LiskovFailing;
 using DSA_PREP.VIghnesh.SystemDesign.ObserverDesignPattern.ImplClasses.ObservableImpl;
@@ -236,8 +237,15 @@ public class Program
         //bool res = ValidPalindromeII.ValidPalindromesII(str);
         //Console.WriteLine(res);
 
-        string str = "babad";
-         str =Longest_Palindromic_String.PalindormeStrig(str);
-        Console.WriteLine(str);
+        //string str = "babad";
+        // str =Longest_Palindromic_String.PalindormeStrig(str);
+        //Console.WriteLine(str);
+
+        string s = "cbaebabacd";
+        string p = "abc";
+        //List<int> startingIndex = Find_all_Anagram_in_a_string.Substrings(s, p);
+        List<int> startingIndex = Find_all_Anagram_in_a_string.Anagram_Brute_Force(s, p);
+
+        Console.WriteLine(startingIndex);
     }
 }
