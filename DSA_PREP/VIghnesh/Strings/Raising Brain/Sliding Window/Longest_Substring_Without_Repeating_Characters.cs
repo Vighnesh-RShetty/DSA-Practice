@@ -68,7 +68,7 @@ public class Longest_Substring_Without_Repeating_Characters
             }
             else
             {
-                left = Math.Max(left, stringDictionary[right]);
+                left = Math.Max(left, stringDictionary[str[right]]+1);
             }
 
            
