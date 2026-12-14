@@ -251,9 +251,14 @@ public class Program
         // List<int> res = Optimized_Find_All_Anagram_In_String.FindAllSubString_Optim(s, p);
         //Console.WriteLine(res);
 
-        string str = "abcabcbb";
+        //string str = "abcabcbb";
         //int maxLength = Longest_Substring_Without_Repeating_Characters.LongestSubstringWithoutRepeatingChar_Brute(str);
-        int maxLength = Longest_Substring_Without_Repeating_Characters.LongestSubstringWithoutRepeatingChar_Optimal(str);
-        Console.Write(maxLength);
+        //int maxLength = Longest_Substring_Without_Repeating_Characters.LongestSubstringWithoutRepeatingChar_Optimal(str);
+        //Console.Write(maxLength);
+
+        string str = "aabacbebebe";
+        int k = 3;
+       int ans = Longest_Substring_With_K_Unique.Brute_Longest_Substring_With_K_Unique(str, k);
+        Console.WriteLine(ans);
     }
 }
